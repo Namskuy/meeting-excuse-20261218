@@ -1,10 +1,10 @@
 // The Funniest Excuse for Missing a Meeting
-// The focus status he faked became an authority he dared not interrupt.
+// Greg's sarcastic text delivers the news: absent people get assigned everything.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Sorry, I set my status to 'in a meeting' for focus, then believed it and didn't dare interrupt myself.";
+  "Sorry, I forgot until Greg texted 'bold strategy' at 2:40, by which point I'd been assigned everything.";
 
 const chars = [...ENTRY].length;
 if (chars < 1 || chars > 150 || !ENTRY.trim()) {
