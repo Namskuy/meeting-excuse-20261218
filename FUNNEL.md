@@ -1,122 +1,118 @@
-# FUNNEL — The Funniest Excuse for Missing a Meeting
+# Meeting Excuse — tier-check draft 2026-12-20 12:15 WIB (draft-only)
 
-Bismillah. Campaign u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65,
-free (API entryFeeUsd null, entryFeesUsd 0.00), $2 top 10, deadline
-11:30 WIB 21 Dec 2026, 160 submissions at first fetch 18 Dec.
-Form: one single English sentence, at most 20 words, said by an employee
-to their boss after forgetting an important meeting. Gate: entry.txt
-UTF-8, 1-150 chars. Judge order: funny sayable excuse aimed at a boss,
-laugh on first read with twist/punchline, fresh not cliche, natural
-spoken, one crisp sentence <=20 words.
+Bismillah. Slug u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65.
+Free, $2 top 10, final 11:30 WIB 21 Dec 2026 (R3). Form (RULES.txt):
+ONE English sentence, at most 20 words, excuse actually sayable to your
+boss after FORGETTING an important meeting; judged humor > originality >
+natural delivery. Gate: entry.txt 1-150 chars.
 
-Antigravity: one short test this run, 429 RESOURCE_EXHAUSTED, reset in
-about 84 hours. No Antigravity verdict exists; judged against the brief,
-WINNER-PATTERNS, LESSONS, and winner texts. No other judging route used.
+Antigravity: 429 until ~22 Dec (parent brief). NOT called. No verdict
+claimed; pairwise judged by Builder vs brief + playbook (LESSONS §13,
+WINNER-PATTERNS, SKILL-UPGRADES one-liner), recorded honestly.
 
-Winner study (finished similar): Skipping a Meeting rank 1 lufiaq,
-mechanic said "listen", 40 minutes, crying, dad's exact cough — quoted
-word, elapsed time, emotional escalation, absurd callback; but that text
-is several sentences and 25 words, so it would fail this form. Deadline
-Excuse rank 1: wrong client loved it, paid, employed — escalation chain.
-Late excuse rank 1: goose/lanyard/security — specific artefact, chain.
-Our older meeting line (told the meeting I was sick, both lying) ranked
-1524/2847: one beat, no specific artefact, no consequence. Dimension to
-beat that: CONSEQUENCE + CRAFT inside 20 words — a named artefact (the
-status) causes the absence and closes the loop on itself. Saturated
-shapes avoided: calendar invite, wrong meeting, mute button, cat,
-traffic, alarm snooze, meeting-about-meetings, plant, future me,
-shampoo applause (already in this field's titles).
+## Control (live entry, bot/ untouched)
+Submission 01a28fb1-f32c-7621-87ab-ab21dc39f280, R2 rank 2622/5047,
+score 275860 (API /rounds verified this run; artifact.txt without phase
+returned the text, ?phase=final 404 for this not-yet-final entry).
+Text (17 words, 103 chars):
+"Sorry, I forgot until Greg texted 'bold strategy' at 2:40, by which
+point I'd been assigned everything."
+R1 predecessor (status/'in a meeting' loop) was 2302/4395 — same
+mid-field percentile. Diagnosis of why BOTH lost:
+1. Passive narrator. Both entries observe a mishap; neither confesses
+   causing it. WINNER-PATTERNS P1 (complicit confession) is absent —
+   the systematic gap the playbook names in our losing lines.
+2. Saturated consequence. "Assigned everything / got the action item /
+   made chair" is the crowded mid-field genre, proven by R2 neighbours
+   fetched this run: 2620 "security threw me out twice; minutes still
+   gave me the action item", 2623 "reading this at 9:07 makes you
+   chair; HR has the minutes", 2617 doorbell/house locked me out.
+   The Greg line's payoff is one of thousands like it.
+3. No artefact, no boss-directed consequence. Greg + 2:40 are specific
+   (P5 half-met) but nothing physical changes hands and the boss, the
+   person being spoken to, loses nothing in the story.
+Not near-reward (2622 vs top-10), so §21 freeze does not apply;
+Force_Last downside is bounded — control is already mid-field.
 
-## 30 candidates (all one sentence, <=20 words, <=150 chars)
+## Winner structure applied (not copied)
+LESSONS §13 + SKILL-UPGRADES: secret unknown to another party ->
+consequence to a specific person -> final clause reverses; specific
+object/number over adjectives; P1 complicit, P4 callback, P5 detail.
+Proxy rank-1 texts (WINNER-PATTERNS §3): Skipping-a-Meeting lufiaq
+(mechanic/"listen."/cough, 777.175) and Funniest Late Excuse goose
+stole lanyard (727.913). Both are multi-sentence / over this brief's
+20-word one-sentence form; both win on confession-adjacent escalation
++ specific consequence landing on a named party. Blind board: true
+leader text not fetchable; neighbours above are the honest evidence.
 
-1. Sorry, I set my status to 'in a meeting' for focus, then believed it and didn't dare interrupt myself.
-2. I set a reminder for 10:00, it rang at 10:00, I thanked it, and we both considered the job done.
-3. Sorry, I was drafting my apology for being late, and it took so long I became absent.
-4. I wrote 'MEETING!!!' on a sticky note, stuck it to my laptop, and closed the laptop on the evidence.
-5. I typed 'on my way' to the wrong chat, got three thumbs-ups, and felt officially excused.
-6. I saw your 'joining?' and replied in my head so confidently I thought you'd heard it.
-7. I joined the meeting in my dream, presented beautifully, and woke up expecting the minutes.
-8. My calendar said 'tentative,' so I treated the meeting like a rumor and waited for gossip to confirm it.
-9. I put 'do not forget' in my calendar, then forgot what I wasn't supposed to forget.
-10. I muted the meeting reminder because it kept interrupting my preparation for the meeting.
-11. My phone reminded me at 9:55, I said 'five minutes,' and it mercifully never brought it up again.
-12. I read the agenda, disagreed silently, and assumed my absence counted as a vote.
-13. I brought the Q3 numbers to the kitchen and presented them to the kettle instead.
-14. I followed the invite to Room 3B, found a birthday party, and stayed because leaving felt rude.
-15. I heard my name in the hallway, hid from whoever wanted me, and hid straight through your meeting.
-16. I took 'circle back' literally, walked around the building, and returned after everyone had left.
-17. I practiced saying 'great point' in the mirror, nodded at myself, and closed the meeting early.
-18. I set three alarms labeled 'meeting,' snoozed the third, and woke up legally a different employee.
-19. I dressed for the call, sat at my desk, and waited for someone to invite the person already there.
-20. My smartwatch said 'stand up,' I stood, applauded myself, and sat down feeling accomplished.
-21. I arrived at 9:58 for yesterday's 10:00, so today I gave myself the day off.
-22. I joined an empty room, waited ten minutes, and promoted myself to chair before leaving.
-23. I rehearsed an excuse so well in the car that by arrival I'd forgotten it was for today.
-24. Sorry, I attended the pre-meeting and the post-meeting, and somehow skipped the meeting between them.
-25. I put on a blazer for the video call, felt too formal to interrupt, and made tea instead.
-26. My toddler hid my laptop under the sofa, then charged me one biscuit for its location.
-27. I kept refreshing the invite to see if it would cancel itself out of pity.
-28. I told my assistant app to 'handle it,' it sent 'Great point!' twice, and got thanked by name.
-29. I was waiting for the meeting link to find me, like it knew where I lived.
-30. Sorry, I prepared slides about attending, admired them proudly, and presented them to nobody at 10:04.
-
-## 12
-
-1 status believed, 2 reminder thanked, 3 apology became absent,
-4 sticky-note evidence, 5 wrong-chat thumbs-ups, 6 replied in my head,
-9 do-not-forget loop, 10 muted reminder, 11 phone mercy,
-14 Room 3B birthday, 24 pre/post meeting, 28 assistant thanked.
-Cut: dream minutes and tentative rumor (familiar, slow), agenda vote
-and kettle (no boss consequence), hallway/circle-back/blazer (pun or
-scene without a turn), alarms/toddler (saturated), empty room and
-waiting link (passive), slides (setup longer than payoff).
-
-## 6
-
-1, 2, 3, 4, 5, 6. Cut 9/10/11 (same reminder loop as 2, weaker
-payoff), 14 (wrong-meeting shape already crowded in this field),
-24 (clever structure, no person or artefact), 28 (bot did it, narrator
-not complicit enough, and it implies attendance happened).
-
-## 3
-
-- A (1) status believed: complicit narrator, the lie he told the office
-  becomes the lie he obeys; callback status -> interrupt myself; very
-  sayable to a boss; fresh mechanism.
-- B (4) sticky-note evidence: concrete artefact, visual, 'closed the
-  laptop on the evidence' is a clean punchline; slightly less boss-
-  directed, absence cause is thinner.
-- C (3) apology became absent: sharpest one-flip, meta; but no artefact,
-  no named detail, and it explains lateness more than forgetting.
-
-## Pairwise final, both orders, against judge criteria
-
-A vs B: A wins criteria 2 and 4 — the self-interruption turn is a
-surprise about the speaker, and it sounds like a confession a boss would
-repeat; B wins pure image. A first and A second.
-A vs C: A wins 2, 3, 4 — mechanism plus consequence beats a neat flip
-with nothing concrete in it. A first and A second.
-B vs C: B wins 3 and 5 on artefact and tightness.
-
-## Adu winner texts (honest)
-
-Vs Skipping-a-Meeting rank 1 (mechanic/listen/cough): that text wins raw
-absurd escalation; A wins this brief's form (one sentence, 19 words,
-directly to the boss, forgetting is the cause) and sayability. No claim
-A beats it as pure comedy; it beats it on criteria 1, 4, 5 here.
-Vs Deadline rank 1 (wrong client loved/paid/employed): that chain has
-three escalations; A has two beats (set status, believed it) plus the
-self-interruption callback. A is fresher for a meeting and shorter.
-Vs our old meeting line (both lying, 1524/2847): A adds a concrete
-artefact, a cause, and a consequence to the narrator — the exact gaps
-that line was diagnosed with.
+## Funnel 24 -> 12 -> 6 -> 3 -> 1 (all one sentence, <=20 words)
+Killed early (12): reminder thanked itself (saturated, cf. R1
+neighbours); status believed (our R1 loser); alarm snoozed x3 (worn
+genre); calendar tentative x3 (saturated, written not spoken); empty
+chair got action items (saturated consequence, cf. 2620/2623); coffee
+bribe apology (forgetting cause thin); dream attended meeting (no
+artefact/consequence); toddler hid shoes (genre-worn); muted applauding
+wrong room (no forgetting cause); badge-photo identity stop (security
+genre, cf. 2620); rehearsed apology filed as attended (saturated);
+phone died/laptop updated (tech excuse, no person).
+Semifinal 6:
+1. Hid boss's clicker as joke, forgot where 2:40, searched own desk (20w, 105ch)
+2. Told intern boss cancelled as joke, forgot, he sent everyone home 2:40 (18w, 94ch)
+3. Bakery handed boss's birthday cake 2:40 iced 'Sorry I missed the meeting' (20w, 110ch)
+4. Mum called 2:40 asking if boss is 'the nice one'; defending you till 3:15 (20w, 105ch)
+5. Moved meeting-room sign as joke, forgot, waited alone Room 4B till 3:10 (18w, 95ch)
+6. Stuck in lift, CEO cried about divorce, now calls me mate (form-tight, indiscreet)
+6->3: #6 secret is someone else's, narrator passive again; #5 strong
+image but consequence lands only on narrator, boss loses nothing;
+#4 warm and boss-directed but escalation low, no artefact, mum-call
+genre is gentle where winners escalate.
+Final 3 pairwise, both orders, humor > originality > delivery:
+- 1 vs 2: #2 has bigger escalation (everyone sent home) but breaks
+  the brief's logic — if everyone went home there was no meeting to
+  miss, and it confesses sabotage, not forgetting. #1's forgetting is
+  the engine (forgot where), consequence hits the boss directly
+  (his clicker, his meeting), and the final clause reverses the joke
+  onto the narrator's own desk. 1 wins both orders.
+- 1 vs 3: #3 has the best artefact image (iced apology) but the
+  forgetting is decorative — collecting a cake is a choice, and a
+  pre-iced apology reads staged. #1 is a confession a real employee
+  blurts out; delivery criterion. 1 wins both orders.
+- 2 vs 3: 2 wins humor/escalation, 3 wins delivery/charm.
 
 ## Winner
+"Sorry, I hid your clicker for a joke, forgot where at 2:40, and spent
+your meeting searching my own desk."
+20 words, 105 chars, one sentence, <=150 gate. Original twist: the
+excuse confesses a prank on the boss himself — secret revealed (hid
+your clicker), consequence to the specific person addressed (boss
+presented clickerless while narrator was absent), final clause
+reverses (the joke's victim searches his own desk; P4 callback
+joke->self, P5 clicker + 2:40, P1 fully complicit).
+Dimension beaten vs control: COMPLICITY + BOSS-DIRECTED CONSEQUENCE +
+ARTEFACT — the three things both our mid-field entries lacked.
 
-"Sorry, I set my status to 'in a meeting' for focus, then believed it and didn't dare interrupt myself."
-19 words, 102 chars, one sentence. Original twist: the focus status he
-faked becomes an authority he is too polite to interrupt — he is both
-the liar and the person fooled, and the boss hears the whole loop in one
-breath. Dimension beaten vs yesterday's best meeting line: CONSEQUENCE
-+ CRAFT. Honest weakness: two beats, not three; if the judge wants
-absurd escalation over dry self-deception, the mechanic-style lines win.
+## §13 gate — pairwise vs control AND winner-proxy (no Antigravity)
+Vs control (Greg/assigned everything, 2622/5047): winner beats it on
+every judged axis — humor (confession + reversal vs dry sarcasm
+quote), originality (prank-confession genre vs assigned-everything
+genre proven saturated by neighbours 2620/2623), delivery (spoken
+confession to the boss about the boss vs reported text from Greg).
+Clear win, both orders.
+Vs winner-proxy: honestly loses raw surreal absurdity to the goose /
+mechanic lines, but both are ineligible under THIS form (multi-
+sentence, >20 words, skipping/late not forgetting-to-boss). On this
+brief's criteria the winner carries their winning structure in legal
+form: secret -> consequence to specific person -> reversal, complicit
+narrator, specific object + time anchor, callback ending. Against the
+fetchable R2 neighbours it is the only line combining confession,
+boss-directed consequence and artefact.
+Residual risk (honest): true leader unseen (blind board); a judge
+preferring pure absurdity over confession comedy could still rank
+this mid-field, and prank-confession is a bet, not a proof. But it is
+a genre change away from two proven mid-field genres, and the control
+sits at 2622/5047 — Force_Last downside small, upside real.
+
+## Verdict: SHIP (draft-only; parent bundles/submits)
+entry.txt written beside this file. bot/ untouched, nothing
+bundled/submitted/published by Builder. No cost. No Antigravity
+verdict exists — do not claim one. No execution-risk notice appeared.
